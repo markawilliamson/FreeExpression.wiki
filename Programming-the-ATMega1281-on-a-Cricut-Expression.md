@@ -2,6 +2,6 @@ The motherboard in the Cricut Expression model 1 (CREX001) machine contains an A
 
 Also available for more advanced users are the test connections for a JTAG interface.  This can be used to program and debug the firmware on the chip.
 
-![Cricut Expression AVR ISP connection](https://drive.google.com/file/d/0B0tF9TwUbk4gQUZlaE9SZ2I3QnM/view?usp=sharing)
+![Cricut Expression AVR ISP connection](https://flic.kr/p/qXj6qY)
 
-![Cricut Expression AVR JTag Connection](https://drive.google.com/file/d/0B0tF9TwUbk4gY1FleW5Rc1hZMzA/view?usp=sharing)
+![Cricut Expression AVR JTag Connection](https://flic.kr/p/q3ATRY)
