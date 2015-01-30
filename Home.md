@@ -18,3 +18,13 @@ This firmware project is designed to be used by someone who meets the following 
 5. You are not doing this to your someone else's machine without permission... They will probably hate you if you mess it up.
 
 Seriously, buy a used unit ($50-$100) from Craigslist or Ebay.
+
+Project Status
+
+Currently the project is in early development.  
+
+Initial fork and port from [Freecut](https://github.com/Arlet/Freecut) which is for a Personal model machine.
+
+Currently the code is not working as expected on the Expression and is a work in progress.
+
+I will not commit the code until I have it working so I can avoid helping you brick your machine.
