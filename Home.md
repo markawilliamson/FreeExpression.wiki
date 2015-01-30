@@ -11,11 +11,10 @@ operate together to cut shapes and fonts from proprietary cartridges.
 
 This firmware project is designed to be used by someone who meets the following criteria:
 
-1)  You bought a used Cricut Expression 1 from Ebay or Craigslist
-2)  You do not have a huge investment in cartridges
-3)  You don't want to be constrained to the manufacturer's shape library
-4)  You are an advanced hobbyist skilled in AVR programming 
-5)  You are not doing this to your someone else's machine without permission... 
-    They will probably hate you if you mess it up.
+1. You bought a used Cricut Expression 1 from Ebay or Craigslist
+2. You do not have a huge investment in cartridges
+3. You don't want to be constrained to the manufacturer's shape library
+4. You are an advanced hobbyist skilled in AVR programming 
+5. You are not doing this to your someone else's machine without permission... They will probably hate you if you mess it up.
 
 Seriously, buy a used unit ($50-$100) from Craigslist or Ebay.
