@@ -2,6 +2,6 @@ The motherboard in the Cricut Expression model 1 (CREX001) machine contains an A
 
 Also available for more advanced users are the test connections for a JTAG interface.  This can be used to program and debug the firmware on the chip.
 
-![Cricut Expression ISP Connections](Datasheets/CricutExpressionISP.jpg)
+[CricutExpressionISP.jpg](https://github.com/thetazzbot/FreeExpression/Datasheets/CricutExpressionISP.jpg)
 
-![Cricut Expression JTAG Connections](Datasheets/CricutExpressionJTAG.jpg)
+[CricutExpressionJTAG.jpg](https://github.com/thetazzbot/FreeExpression/Datasheets/CricutExpressionJTAG.jpg)
